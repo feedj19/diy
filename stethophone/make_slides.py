@@ -51,11 +51,7 @@ def text_slide():
 def photo_slide(path):
     img = Image.new("RGB", (W, H), BG)
     p = Image.open(ASSETS + path).convert("RGB")
-    s = max(W / p.width, H / p.height)
-    p = p.resize((int(p.width * s), int(p.height * s)), Image.LANCZOS)
-    l = (p.width - W) // 2
-    t = (p.height - H) // 2
-    img.paste(p.crop((l, t, l + W, t + H)), (0, 0))
+    img.paste(p, ((W - p.width) // 2, (H - p.height) // 2))
     add_logo(img)
     return img
 
