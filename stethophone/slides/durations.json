@@ -1,42 +1,38 @@
 [
  {
-  "file": "slide01_titre.png",
+  "file": "slide01_intro.png",
+  "dur": 6.0
+ },
+ {
+  "file": "slide02_photo.png",
   "dur": 7.0
  },
  {
-  "file": "slide02_principe.png",
-  "dur": 8.0
+  "file": "slide03_photo.png",
+  "dur": 7.0
  },
  {
-  "file": "slide03_materiel.png",
-  "dur": 8.0
+  "file": "slide04_photo.png",
+  "dur": 7.0
  },
  {
-  "file": "slide04_micro.png",
-  "dur": 8.0
+  "file": "slide05_photo.png",
+  "dur": 7.0
  },
  {
-  "file": "slide05_bouteille.png",
-  "dur": 8.0
+  "file": "slide06_photo.png",
+  "dur": 7.0
  },
  {
-  "file": "slide06_airchaud.png",
-  "dur": 8.0
+  "file": "slide07_photo.png",
+  "dur": 7.0
  },
  {
-  "file": "slide07_assemblage.png",
-  "dur": 8.0
+  "file": "slide08_photo.png",
+  "dur": 7.0
  },
  {
-  "file": "slide08_resultat.png",
-  "dur": 9.0
- },
- {
-  "file": "slide09_recap.png",
-  "dur": 9.0
- },
- {
-  "file": "slide10_credits.png",
-  "dur": 9.0
+  "file": "slide09_fin.png",
+  "dur": 7.0
  }
 ]

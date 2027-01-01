@@ -1,19 +1,18 @@
 # Tutoriel vidéo — Stéthophone (DIY expert, François DUSSAUD / Sys69)
 
 ## Livrables
-- `stethophone/build/stethophone_tuto.mp4` — vidéo tutorielle 1920×1080 (H.264 + AAC), 76,6 s, 10 diapos avec fondus enchaînés et musique Lo-Fi 8-bit.
-- `stethophone/slides/slide01..10.png` — les 10 diapos individuelles (1920×1080).
-- `stethophone/build/music_lofi_8bit.wav` — piste musicale Lo-Fi 8-bit générée (126 BPM, boucle chiptune + crépitement vinyle).
+- `build/stethophone_tuto.mp4` — vidéo tutorielle **1080×1080 (1:1)**, 57,2 s, H.264 + AAC : page d'intro, 7 photos plein cadre, page de fin.
+- `slides/` — les 9 diapos individuelles (1080×1080).
+- `assets/music_8bit.mp3` — musique 8-bit fournie (libre de droit), utilisée comme piste audio.
 
 ## Charte appliquée (Archive de Marque Sys69)
-- Fond bleu nuit `#0B192C`, accents cyan `#2D89B8` / acier `#1B6B93`, texte clair `#F4F7FA`.
-- Titres **Inter**, corps **IBM Plex Sans**, éléments techniques **JetBrains Mono**.
-- Logo Sys69 en cartouche blanc à coins arrondis, en haut à gauche sur toutes les diapos (photos comprises).
-- Diapo 1 : « DIY - expert / Stéthophone / François DUSSAUD / Sys69 ».
+- Fond bleu nuit `#0B192C`, accents cyan `#2D89B8`, texte clair `#F4F7FA`.
+- Titres **Inter**, technique **JetBrains Mono**.
+- Logo Sys69 en cartouche blanc à coins arrondis, en haut à gauche sur **toutes** les diapos.
+- Texte uniquement sur intro et fin : « Stéthophone / DIY - Expert / François DUSSAUD / Sys69 ».
 
 ## Régénération
 ```bash
-python3 make_slides.py   # diapos -> slides/
-python3 make_music.py    # musique -> stethophone/build/music_lofi_8bit.wav
-# assemblage ffmpeg (voir build/filter.txt généré par le script d'assemblage)
+python3 make_slides.py   # diapos 1:1 -> slides/
+# assemblage ffmpeg (xfade 0,6 s) + assets/music_8bit.mp3 en audio
 ```
