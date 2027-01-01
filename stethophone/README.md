@@ -1,7 +1,9 @@
 # Tutoriel vidéo — Stéthophone (DIY expert, François DUSSAUD / Sys69)
 
 ## Livrables
-- `build/stethophone_tuto.mp4` — vidéo tutorielle **1080×1080 (1:1)**, 63,6 s, H.264 + AAC : page d'intro, 8 photos plein cadre, page de fin.
+- `build/stethophone_tuto.mp4` — vidéo tutorielle **1080×1080 (1:1)**, 63,6 s, H.264 + AAC : page d'intro, 8 photos, page de fin.
+- `build/stethophone_tuto_Youtube_Short.mp4` — version **1080×1920 (vertical, Youtube Short)**, 63,6 s, mêmes diapos centrées sur fond bleu nuit, logo en haut à gauche.
+- `slides_short/` — les 10 diapos verticales (1080×1920).
 - `slides/` — les 9 diapos individuelles (1080×1080).
 - `assets/music_8bit.mp3` — musique 8-bit fournie (libre de droit), utilisée comme piste audio.
 
