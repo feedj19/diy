@@ -58,10 +58,10 @@ def photo_slide(path):
 slides = []
 slides.append(("slide01_intro.png", 6.0, text_slide()))
 photos = ["materiel.jpg", "micro.jpg", "bouteille.jpg", "goulot.jpg",
-          "filetage.jpg", "airchaud.jpg", "resultat.jpg"]
+          "filetage.jpg", "airchaud.jpg", "resultat.jpg", "piece3d.jpg"]
 for i, p in enumerate(photos, start=2):
     slides.append((f"slide{i:02d}_photo.png", 7.0, photo_slide(p)))
-slides.append(("slide09_fin.png", 7.0, text_slide()))
+slides.append(("slide10_fin.png", 7.0, text_slide()))
 
 for name, dur, im in slides:
     im.save(OUT + name)
